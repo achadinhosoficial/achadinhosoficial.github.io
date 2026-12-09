@@ -1,5 +1,7 @@
 # Achadinhos da Shopee: página de links da bio
 
+No ar em **https://achadinhosoficial.github.io** (organização GitHub achadinhosoficial).
+
 Página estática (GitHub Pages) com os produtos dos posts do @achadosshopeermo e os links de afiliado.
 
 ## Como adicionar um produto
