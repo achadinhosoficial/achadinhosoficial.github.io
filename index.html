@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achadinhos Shopee · links dos posts</title>
+<meta name="description" content="Todos os achadinhos da Shopee que aparecem nos nossos posts, com link direto.">
+<meta name="theme-color" content="#FF6B1A">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23FF6B1A'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --laranja:#FF6B1A; --laranja-esc:#E5540A; --laranja-claro:#FFE3CF;
+    --creme:#FFF7F0; --texto:#2A170B; --suave:#8A6A55; --branco:#fff;
+    --raio:18px; --sombra:0 6px 20px rgba(229,84,10,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--creme);color:var(--texto);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+
+  .topo{background:linear-gradient(160deg,#FF8A3D 0%,var(--laranja) 45%,var(--laranja-esc) 100%);color:var(--branco);padding:36px 20px 64px;text-align:center;position:relative;overflow:hidden}
+  .topo::before,.topo::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.10)}
+  .topo::before{width:220px;height:220px;top:-90px;right:-60px}
+  .topo::after{width:140px;height:140px;bottom:-50px;left:-40px}
+  .avatar{width:88px;height:88px;border-radius:50%;background:var(--branco);color:var(--laranja);display:grid;place-items:center;font-size:40px;font-weight:800;margin:0 auto 14px;box-shadow:0 8px 24px rgba(0,0,0,.15);border:4px solid rgba(255,255,255,.6)}
+  .topo h1{font-size:26px;font-weight:800;letter-spacing:-.3px}
+  .topo p{font-size:14.5px;opacity:.95;margin-top:6px;line-height:1.5}
+  .redes{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+  .redes a{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.55);padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600;backdrop-filter:blur(4px);transition:background .2s}
+  .redes a:hover{background:rgba(255,255,255,.3)}
+  .redes svg{width:17px;height:17px;fill:currentColor}
+
+  main{max-width:960px;margin:-36px auto 0;padding:0 14px 40px;position:relative}
+  .busca{background:var(--branco);border-radius:999px;box-shadow:var(--sombra);display:flex;align-items:center;gap:10px;padding:6px 8px 6px 18px}
+  .busca svg{width:20px;height:20px;fill:var(--suave);flex:none}
+  .busca input{border:0;outline:0;font:inherit;font-size:15px;flex:1;padding:10px 0;background:transparent;color:var(--texto)}
+  .busca input::placeholder{color:#B99A86}
+
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:16px 2px 6px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;border:1.5px solid var(--laranja-claro);background:var(--branco);color:var(--texto);font:inherit;font-size:13.5px;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer;transition:all .15s}
+  .chip.ativo{background:var(--laranja);border-color:var(--laranja);color:var(--branco)}
+
+  .info{font-size:13px;color:var(--suave);margin:10px 4px 14px}
+  .grade{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:640px){.grade{grid-template-columns:repeat(3,1fr);gap:16px}}
+  @media(min-width:900px){.grade{grid-template-columns:repeat(4,1fr)}}
+
+  .card{background:var(--branco);border-radius:var(--raio);overflow:hidden;box-shadow:0 2px 10px rgba(42,23,11,.06);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s;position:relative}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--sombra)}
+  .foto{aspect-ratio:4/5;background:var(--laranja-claro);overflow:hidden}
+  .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .selo{position:absolute;top:10px;left:10px;background:var(--laranja);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.3px}
+  .corpo{padding:12px 12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .cat{font-size:11px;font-weight:600;color:var(--laranja-esc);text-transform:uppercase;letter-spacing:.6px}
+  .nome{font-size:14px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:38px}
+  .preco{font-size:17px;font-weight:800;color:var(--texto)}
+  .preco small{font-size:11px;font-weight:500;color:var(--suave);display:block;margin-bottom:-2px}
+  .botao{margin-top:auto;background:var(--laranja);color:#fff;text-align:center;font-weight:700;font-size:13.5px;padding:10px;border-radius:12px;transition:background .15s}
+  .card:hover .botao{background:var(--laranja-esc)}
+
+  .vazio{text-align:center;color:var(--suave);padding:40px 10px;display:none}
+  footer{text-align:center;font-size:12px;color:var(--suave);padding:10px 20px 32px;line-height:1.6;max-width:620px;margin:0 auto}
+</style>
+</head>
+<body>
+  <header class="topo">
+    <div class="avatar">A</div>
+    <h1>Achadinhos da Shopee</h1>
+    <p>Todos os achados dos nossos posts num só lugar 🧡<br>Toca no produto e vai direto pra Shopee</p>
+    <nav class="redes">
+      <a href="https://www.instagram.com/achadosshopeermo/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+        Instagram
+      </a>
+      <a href="https://www.tiktok.com/@achadosshopee.brsl" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.3V2h-3.4v13.7a2.9 2.9 0 01-5.2 1.7 2.9 2.9 0 013.2-4.5V9.4a6.3 6.3 0 00-5.4 10.7 6.3 6.3 0 0010.8-4.4V8.8a8.2 8.2 0 004.8 1.5V6.9l-1-.2z"/></svg>
+        TikTok
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <label class="busca">
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1016 9.5a6.5 6.5 0 01-1.6 4.3l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 110-9 4.5 4.5 0 010 9z"/></svg>
+      <input id="busca" type="search" placeholder="Buscar achadinho… (ex.: taça, luminária)" autocomplete="off">
+    </label>
+    <div class="chips" id="chips"></div>
+    <p class="info" id="info"></p>
+    <section class="grade" id="grade"></section>
+    <p class="vazio" id="vazio">Nenhum achadinho encontrado 😕<br>Tenta outra palavra!</p>
+  </main>
+
+  <footer>
+    Os links desta página são links de afiliado: se você comprar por eles, a gente pode ganhar uma pequena comissão, sem custo extra pra você. 🧡<br>
+    Preços e estoque podem mudar a qualquer momento: confira sempre na Shopee.
+  </footer>
+
+<script>
+  const NOVO_DIAS = 3;
+  const grade = document.getElementById('grade'), chipsEl = document.getElementById('chips'),
+        busca = document.getElementById('busca'), info = document.getElementById('info'), vazio = document.getElementById('vazio');
+  let produtos = [], categoria = 'Todos';
+
+  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const ehNovo = d => (Date.now() - new Date(d + 'T12:00:00')) / 864e5 <= NOVO_DIAS;
+
+  function chips(){
+    const cats = ['Todos', ...new Set(produtos.map(p => p.categoria))];
+    chipsEl.innerHTML = '';
+    cats.forEach(c => {
+      const b = document.createElement('button');
+      b.className = 'chip' + (c === categoria ? ' ativo' : '');
+      b.textContent = c;
+      b.onclick = () => { categoria = c; chips(); render(); };
+      chipsEl.appendChild(b);
+    });
+  }
+
+  function render(){
+    const q = norm(busca.value.trim());
+    const lista = produtos.filter(p =>
+      (categoria === 'Todos' || p.categoria === categoria) &&
+      (!q || norm(p.nome + ' ' + p.categoria).includes(q)));
+    grade.innerHTML = '';
+    lista.forEach(p => {
+      const a = document.createElement('a');
+      a.className = 'card'; a.href = p.link; a.target = '_blank'; a.rel = 'sponsored noopener';
+      a.innerHTML = `
+        ${ehNovo(p.data) ? '<span class="selo">NOVO</span>' : ''}
+        <div class="foto"><img loading="lazy" alt=""></div>
+        <div class="corpo">
+          <span class="cat"></span>
+          <h2 class="nome"></h2>
+          ${p.preco ? '<div class="preco"><small>a partir de</small>R$ <span></span></div>' : ''}
+          <span class="botao">Ver na Shopee</span>
+        </div>`;
+      a.querySelector('img').src = p.imagem;
+      a.querySelector('img').alt = p.nome;
+      a.querySelector('.cat').textContent = p.categoria;
+      a.querySelector('.nome').textContent = p.nome;
+      if (p.preco) a.querySelector('.preco span').textContent = p.preco;
+      grade.appendChild(a);
+    });
+    info.textContent = `${lista.length} achadinho${lista.length === 1 ? '' : 's'}`;
+    vazio.style.display = lista.length ? 'none' : 'block';
+  }
+
+  fetch('produtos.json', {cache: 'no-store'})
+    .then(r => r.json())
+    .then(d => {
+      // os mais novos primeiro; dentro do mesmo dia, mantém a ordem do arquivo
+      produtos = d.map((p, i) => ({...p, _i: i}))
+                  .sort((a, b) => (b.data || '').localeCompare(a.data || '') || a._i - b._i);
+      chips(); render();
+    })
+    .catch(() => { info.textContent = 'Não consegui carregar os produtos agora. Tenta atualizar a página.'; });
+  busca.addEventListener('input', render);
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+[
+  {"nome": "Kit 6 taças de vidro Diamond 340 ml", "preco": "34,90", "categoria": "Cozinha", "link": "https://s.shopee.com.br/6L6dQjzOEE", "imagem": "img/tacas.jpg", "data": "2026-12-08"},
+  {"nome": "Kit 3 potes de geladeira com escorredor", "preco": "43,99", "categoria": "Cozinha", "link": "https://s.shopee.com.br/1qeE4RQCI5", "imagem": "img/potes-geladeira.jpg", "data": "2026-12-08"},
+  {"nome": "Kit 3 potes de vidro com tampa de coração", "preco": "68,90", "categoria": "Cozinha", "link": "https://s.shopee.com.br/1LhxTWS6J0", "imagem": "img/potes-coracao.jpg", "data": "2026-12-08"},
+
+  {"nome": "Caixa rosa eterna + colar", "preco": "49,90", "categoria": "Presentes", "link": "https://s.shopee.com.br/2BH4NTJVHe", "imagem": "img/rosa.jpg", "data": "2026-12-08"},
+  {"nome": "Massageador de pescoço com aquecimento", "preco": "77,59", "categoria": "Presentes", "link": "https://s.shopee.com.br/20xeBAK8cd", "imagem": "img/massageador.jpg", "data": "2026-12-08"},
+  {"nome": "Luminária globo de cristal 3D", "preco": "14,50", "categoria": "Presentes", "link": "https://s.shopee.com.br/9fN5JHPKhg", "imagem": "img/globo.jpg", "data": "2026-12-08"},
+  {"nome": "Kit mini difusor + 5 essências", "preco": "39,99", "categoria": "Presentes", "link": "https://s.shopee.com.br/9pgVVaOhMj", "imagem": "img/difusor.jpg", "data": "2026-12-08"},
+  {"nome": "Copo térmico 1,2 L com alça e canudo", "preco": "40,79", "categoria": "Presentes", "link": "https://s.shopee.com.br/9KkEufQbNe", "imagem": "img/copo.jpg", "data": "2026-12-08"},
+  {"nome": "Kit spa facial 6 peças", "preco": "21,99", "categoria": "Presentes", "link": "https://s.shopee.com.br/9V3f6yPy2h", "imagem": "img/spa.jpg", "data": "2026-12-08"},
+  {"nome": "Porta-joias de couro camada dupla", "preco": "11,88", "categoria": "Presentes", "link": "https://s.shopee.com.br/6L6dL9c1T6", "imagem": "img/porta-joias.jpg", "data": "2026-12-08"},
+  {"nome": "Pantufa de pelúcia", "preco": "19,99", "categoria": "Presentes", "link": "https://s.shopee.com.br/BVzzq8EmA", "imagem": "img/pantufa.jpg", "data": "2026-12-08"},
+
+  {"nome": "Guirlanda com fio de fada", "preco": "22,99", "categoria": "Natal", "link": "https://s.shopee.com.br/2gDKyLELL7", "imagem": "img/guirlanda.jpg", "data": "2026-12-08"},
+  {"nome": "Cascata de LED (cortina pisca-pisca)", "preco": "31,99", "categoria": "Natal", "link": "https://s.shopee.com.br/3B9bZGCRKE", "imagem": "img/cascata.jpg", "data": "2026-12-08"},
+  {"nome": "Kit de enfeites pra árvore", "preco": "44,90", "categoria": "Natal", "link": "https://s.shopee.com.br/30qBMxD4fD", "imagem": "img/enfeites.jpg", "data": "2026-12-08"},
+  {"nome": "Kit 8 enfeites de acrílico espelhado", "preco": "19,90", "categoria": "Natal", "link": "https://s.shopee.com.br/3VmRxsBAeK", "imagem": "img/espelhados.jpg", "data": "2026-12-08"},
+  {"nome": "Toalha de mesa jacquard natalina", "preco": "27,90", "categoria": "Natal", "link": "https://s.shopee.com.br/3LT1lZBnzJ", "imagem": "img/toalha.jpg", "data": "2026-12-08"},
+  {"nome": "Jogo americano redondo (sousplat)", "preco": "49,00", "categoria": "Natal", "link": "https://s.shopee.com.br/1CZnURkgB", "imagem": "img/americano.jpg", "data": "2026-12-08"},
+  {"nome": "Kit 6 canecas de Natal", "preco": "65,00", "categoria": "Natal", "link": "https://s.shopee.com.br/2Vtum5IEbg", "imagem": "img/canecas.jpg", "data": "2026-12-08"},
+  {"nome": "Árvore de mesa em MDF", "preco": "12,99", "categoria": "Natal", "link": "https://s.shopee.com.br/2LaUZmIrwf", "imagem": "img/arvore-mdf.jpg", "data": "2026-12-08"},
+
+  {"nome": "Poltrona bouclê orgânica", "preco": "423,23", "categoria": "Casa", "link": "https://s.shopee.com.br/gSGNT0Xvq", "imagem": "img/poltrona.jpg", "data": "2026-12-08"},
+  {"nome": "Capas de almofada coloridas (kit 4)", "preco": "34,90", "categoria": "Casa", "link": "https://s.shopee.com.br/qlgZlzuat", "imagem": "img/almofadas.jpg", "data": "2026-12-08"},
+  {"nome": "Luminária de vidro vintage", "preco": "177,51", "categoria": "Quarto", "link": "https://s.shopee.com.br/1gKnZIwju4", "imagem": "img/luminaria-vidro.jpg", "data": "2026-12-08"},
+  {"nome": "Quadros coloridos artesanais", "preco": "39,90", "categoria": "Casa", "link": "https://s.shopee.com.br/1qeDlbw6Z7", "imagem": "img/quadros.jpg", "data": "2026-12-08"},
+  {"nome": "Mesa de cabeceira palhinha 2 gavetas", "preco": "405,65", "categoria": "Quarto", "link": "https://s.shopee.com.br/1LhxAgy0a2", "imagem": "img/cabeceira.jpg", "data": "2026-12-08"},
+  {"nome": "Quadro toca-discos", "preco": "19,99", "categoria": "Casa", "link": "https://s.shopee.com.br/7Afk7QfJch", "imagem": "img/toca-discos.jpg", "data": "2026-12-08"},
+  {"nome": "Jogo de lençol 400 fios", "preco": "32,56", "categoria": "Quarto", "link": "https://s.shopee.com.br/7KzAJjegHk", "imagem": "img/lencol-400.jpg", "data": "2026-12-08"},
+  {"nome": "Sofá-cama terracota", "preco": "1.132,62", "categoria": "Casa", "link": "https://s.shopee.com.br/7VIaW2e2wn", "imagem": "img/sofa-cama.jpg", "data": "2026-12-08"},
+
+  {"nome": "Rack industrial madeira e ferro", "preco": "152,00", "categoria": "Casa", "link": "https://s.shopee.com.br/BVzmVCONE", "imagem": "img/rack.jpg", "data": "2026-12-08"},
+  {"nome": "Sapateira com banco de palhinha", "preco": "246,90", "categoria": "Casa", "link": "https://s.shopee.com.br/1CZaCD1iD", "imagem": "img/sapateira.jpg", "data": "2026-12-08"},
+  {"nome": "Aparador cantinho do café", "preco": "258,40", "categoria": "Casa", "link": "https://s.shopee.com.br/W8qB7B7hK", "imagem": "img/aparador-cafe.jpg", "data": "2026-12-08"},
+  {"nome": "Tapete persa bordô", "preco": "122,46", "categoria": "Casa", "link": "https://s.shopee.com.br/LpPyoBl2J", "imagem": "img/tapete.jpg", "data": "2026-12-08"},
+  {"nome": "Jogo de cama xadrez", "preco": "106,40", "categoria": "Quarto", "link": "https://s.shopee.com.br/qlgZj9r1Q", "imagem": "img/cama-xadrez.jpg", "data": "2026-12-08"},
+  {"nome": "Cômoda retrô 6 gavetas", "preco": "680,44", "categoria": "Quarto", "link": "https://s.shopee.com.br/8VB7hqJRto", "imagem": "img/comoda.jpg", "data": "2026-12-08"},
+  {"nome": "Jogo de lençol ponto palito", "preco": "107,26", "categoria": "Quarto", "link": "https://s.shopee.com.br/8KrhVXK5En", "imagem": "img/lencol-palito.jpg", "data": "2026-12-08"},
+  {"nome": "Aparador retrô de madeira", "preco": "321,04", "categoria": "Casa", "link": "https://s.shopee.com.br/8AYHJEKiZm", "imagem": "img/aparador-retro.jpg", "data": "2026-12-08"},
+  {"nome": "Luminária sem fio recarregável", "preco": "39,00", "categoria": "Quarto", "link": "https://s.shopee.com.br/80Er6vLLul", "imagem": "img/luminaria-sem-fio.jpg", "data": "2026-12-08"}
+]
