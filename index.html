@@ -34,7 +34,7 @@
 
   main{max-width:960px;margin:-36px auto 0;padding:0 14px 40px;position:relative}
   .busca{background:var(--branco);border-radius:999px;box-shadow:var(--sombra);display:flex;align-items:center;gap:10px;padding:6px 8px 6px 18px}
-  .busca svg{width:20px;height:20px;fill:var(--suave);flex:none}
+  .busca svg{width:20px;height:20px;color:var(--suave);flex:none}
   .busca input{border:0;outline:0;font:inherit;font-size:15px;flex:1;padding:10px 0;background:transparent;color:var(--texto)}
   .busca input::placeholder{color:#B99A86}
 
@@ -84,7 +84,7 @@
 
   <main>
     <label class="busca">
-      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1016 9.5a6.5 6.5 0 01-1.6 4.3l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 110-9 4.5 4.5 0 010 9z"/></svg>
+      <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
       <input id="busca" type="search" placeholder="Buscar achadinho… (ex.: taça, luminária)" autocomplete="off">
     </label>
     <div class="chips" id="chips"></div>
