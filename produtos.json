@@ -1,4 +1,11 @@
 [
+  {"nome": "Carrinho organizador em acrílico 3 ou 4 andares", "preco": "54,99", "categoria": "Casa", "link": "https://s.shopee.com.br/1BOhljSwtq", "imagem": "img/carrinho-organizador-acrilico.jpg", "data": "2026-12-16"},
+  {"nome": "Kit colmeia organizadora de gavetas", "preco": "19,90", "categoria": "Quarto", "link": "https://s.shopee.com.br/115HZQTaEp", "imagem": "img/kit-colmeia-organizadora-gavetas.jpg", "data": "2026-12-16"},
+  {"nome": "Cabide multifuncional para calças 5 divisórias", "preco": "21,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/9V3ph2xDzV", "imagem": "img/cabide-calcas-5-divisorias.jpg", "data": "2026-12-16"},
+  {"nome": "Caminho de mesa natalino Oxford 1,40x50cm", "preco": "27,99", "categoria": "Natal", "link": "https://s.shopee.com.br/A006HzGqZG", "imagem": "img/caminho-mesa-natal-oxford.jpg", "data": "2026-12-16"},
+  {"nome": "Sousplat completo com capas, bases e guardanapos", "preco": "42,90", "categoria": "Natal", "link": "https://s.shopee.com.br/AAJWUIGDEJ", "imagem": "img/sousplat-completo-capas-guardanapos.jpg", "data": "2026-12-16"},
+  {"nome": "Jogo americano natalino 6 peças + porta-copos", "preco": "41,90", "categoria": "Natal", "link": "https://s.shopee.com.br/9fNFtNI7FE", "imagem": "img/jogo-americano-natalino-porta-copos.jpg", "data": "2026-12-16"},
+  {"nome": "Lixeira com sensor automático 16 litros", "preco": "69,99", "categoria": "Banheiro", "link": "https://s.shopee.com.br/4qI08VwBDc", "imagem": "img/lixeira-sensor-automatico-16l.jpg", "data": "2026-12-16"},
   {"nome": "Capas de almofada de Natal (kit)", "preco": "49,90", "categoria": "Natal", "link": "https://s.shopee.com.br/A004txxhtb", "imagem": "img/capas-almofada-natal.jpg", "data": "2026-12-15"},
   {"nome": "Vela de LED de vidro efeito chama", "preco": "13,00", "categoria": "Natal", "link": "https://s.shopee.com.br/AAJV6Gx4Yc", "imagem": "img/vela-led-vidro-efeito-chama.jpg", "data": "2026-12-15"},
   {"nome": "Guirlanda de Natal com fio de luz de fada", "preco": "22,99", "categoria": "Natal", "link": "https://s.shopee.com.br/AKcvIZwRDd", "imagem": "img/guirlanda-natal-fio-de-fada.jpg", "data": "2026-12-15"},
@@ -14,7 +21,8 @@
   {"nome": "Porta temperos giratório 9 potes de vidro", "preco": "31,59", "categoria": "Cozinha", "link": "https://s.shopee.com.br/AKcokLOqVi", "imagem": "img/porta-temperos-giratorio-9-potes.jpg", "data": "2026-12-10"},
   {"nome": "Kit 12 utensílios de cozinha em silicone com suporte", "preco": "35,99", "categoria": "Cozinha", "link": "https://s.shopee.com.br/2LaXX965JR", "imagem": "img/kit-12-utensilios-silicone.jpg", "data": "2026-12-10"},
   {"nome": "Kit 2 tábuas de corte + faca com proteção", "preco": "21,69", "categoria": "Cozinha", "link": "https://s.shopee.com.br/5LE8n9hsem", "imagem": "img/kit-2-tabuas-corte-faca.jpg", "data": "2026-12-10"},
-  {"nome": "Escorredor de louça duplo 2 andares", "preco": "39,89", "categoria": "Cozinha", "link": "https://s.shopee.com.br/5VXYzShFJp", "imagem": "img/escorredor-louca-roma-2-andares.jpg", "data": "2026-12-10"},  {"nome": "Espelho orgânico 120x50 (com ou sem LED)", "preco": "79,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/9pgXJG005P", "imagem": "img/espelho-organico-led.jpg", "data": "2026-12-09"},
+  {"nome": "Escorredor de louça duplo 2 andares", "preco": "39,89", "categoria": "Cozinha", "link": "https://s.shopee.com.br/5VXYzShFJp", "imagem": "img/escorredor-louca-roma-2-andares.jpg", "data": "2026-12-10"},
+  {"nome": "Espelho orgânico 120x50 (com ou sem LED)", "preco": "79,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/9pgXJG005P", "imagem": "img/espelho-organico-led.jpg", "data": "2026-12-09"},
   {"nome": "Tapete felpudo 2,00x1,30", "preco": "69,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/60TokDEarg", "imagem": "img/tapete-felpudo-texfine.jpg", "data": "2026-12-09"},
   {"nome": "Cortina blackout com voil xadrez", "preco": "34,79", "categoria": "Quarto", "link": "https://s.shopee.com.br/6AnEwWDxWj", "imagem": "img/cortina-blackout-voil-xadrez.jpg", "data": "2026-12-09"},
   {"nome": "Kit 2 abajures de madeira com cúpula", "preco": "56,80", "categoria": "Quarto", "link": "https://s.shopee.com.br/6L6f8pDKBm", "imagem": "img/kit-2-abajur-la-finesse.jpg", "data": "2026-12-09"},
@@ -35,11 +43,9 @@
   {"nome": "Bolsa de praia listrada", "preco": "29,94", "categoria": "Verão", "link": "https://s.shopee.com.br/9V3g9sB7hI", "imagem": "img/bolsa-praia.jpg", "data": "2026-12-09"},
   {"nome": "Óculos de sol feminino", "preco": "16,00", "categoria": "Verão", "link": "https://s.shopee.com.br/9KkFxZBl2H", "imagem": "img/oculos-sol.jpg", "data": "2026-12-09"},
   {"nome": "Mini aspirador de pó 3 em 1", "preco": "21,99", "categoria": "Casa", "link": "https://s.shopee.com.br/2BH5QPL2OS", "imagem": "img/mini-aspirador.jpg", "data": "2026-12-09"},
-
   {"nome": "Kit 6 taças de vidro Diamond 340 ml", "preco": "34,90", "categoria": "Cozinha", "link": "https://s.shopee.com.br/6L6dQjzOEE", "imagem": "img/tacas.jpg", "data": "2026-12-08"},
   {"nome": "Kit 3 potes de geladeira com escorredor", "preco": "43,99", "categoria": "Cozinha", "link": "https://s.shopee.com.br/1qeE4RQCI5", "imagem": "img/potes-geladeira.jpg", "data": "2026-12-08"},
   {"nome": "Kit 3 potes de vidro com tampa de coração", "preco": "68,90", "categoria": "Cozinha", "link": "https://s.shopee.com.br/1LhxTWS6J0", "imagem": "img/potes-coracao.jpg", "data": "2026-12-08"},
-
   {"nome": "Caixa rosa eterna + colar", "preco": "49,90", "categoria": "Presentes", "link": "https://s.shopee.com.br/2BH4NTJVHe", "imagem": "img/rosa.jpg", "data": "2026-12-08"},
   {"nome": "Massageador de pescoço com aquecimento", "preco": "77,59", "categoria": "Presentes", "link": "https://s.shopee.com.br/20xeBAK8cd", "imagem": "img/massageador.jpg", "data": "2026-12-08"},
   {"nome": "Luminária globo de cristal 3D", "preco": "14,50", "categoria": "Presentes", "link": "https://s.shopee.com.br/9fN5JHPKhg", "imagem": "img/globo.jpg", "data": "2026-12-08"},
@@ -48,7 +54,6 @@
   {"nome": "Kit spa facial 6 peças", "preco": "21,99", "categoria": "Presentes", "link": "https://s.shopee.com.br/9V3f6yPy2h", "imagem": "img/spa.jpg", "data": "2026-12-08"},
   {"nome": "Porta-joias de couro camada dupla", "preco": "11,88", "categoria": "Presentes", "link": "https://s.shopee.com.br/6L6dL9c1T6", "imagem": "img/porta-joias.jpg", "data": "2026-12-08"},
   {"nome": "Pantufa de pelúcia", "preco": "19,99", "categoria": "Presentes", "link": "https://s.shopee.com.br/BVzzq8EmA", "imagem": "img/pantufa.jpg", "data": "2026-12-08"},
-
   {"nome": "Guirlanda com fio de fada", "preco": "22,99", "categoria": "Natal", "link": "https://s.shopee.com.br/2gDKyLELL7", "imagem": "img/guirlanda.jpg", "data": "2026-12-08"},
   {"nome": "Cascata de LED (cortina pisca-pisca)", "preco": "31,99", "categoria": "Natal", "link": "https://s.shopee.com.br/3B9bZGCRKE", "imagem": "img/cascata.jpg", "data": "2026-12-08"},
   {"nome": "Kit de enfeites pra árvore", "preco": "44,90", "categoria": "Natal", "link": "https://s.shopee.com.br/30qBMxD4fD", "imagem": "img/enfeites.jpg", "data": "2026-12-08"},
@@ -57,7 +62,6 @@
   {"nome": "Jogo americano redondo (sousplat)", "preco": "49,00", "categoria": "Natal", "link": "https://s.shopee.com.br/1CZnURkgB", "imagem": "img/americano.jpg", "data": "2026-12-08"},
   {"nome": "Kit 6 canecas de Natal", "preco": "65,00", "categoria": "Natal", "link": "https://s.shopee.com.br/2Vtum5IEbg", "imagem": "img/canecas.jpg", "data": "2026-12-08"},
   {"nome": "Árvore de mesa em MDF", "preco": "12,99", "categoria": "Natal", "link": "https://s.shopee.com.br/2LaUZmIrwf", "imagem": "img/arvore-mdf.jpg", "data": "2026-12-08"},
-
   {"nome": "Poltrona bouclê orgânica", "preco": "423,23", "categoria": "Casa", "link": "https://s.shopee.com.br/gSGNT0Xvq", "imagem": "img/poltrona.jpg", "data": "2026-12-08"},
   {"nome": "Capas de almofada coloridas (kit 4)", "preco": "34,90", "categoria": "Casa", "link": "https://s.shopee.com.br/qlgZlzuat", "imagem": "img/almofadas.jpg", "data": "2026-12-08"},
   {"nome": "Luminária de vidro vintage", "preco": "177,51", "categoria": "Quarto", "link": "https://s.shopee.com.br/1gKnZIwju4", "imagem": "img/luminaria-vidro.jpg", "data": "2026-12-08"},
@@ -66,7 +70,6 @@
   {"nome": "Quadro toca-discos", "preco": "19,99", "categoria": "Casa", "link": "https://s.shopee.com.br/7Afk7QfJch", "imagem": "img/toca-discos.jpg", "data": "2026-12-08"},
   {"nome": "Jogo de lençol 400 fios", "preco": "32,56", "categoria": "Quarto", "link": "https://s.shopee.com.br/7KzAJjegHk", "imagem": "img/lencol-400.jpg", "data": "2026-12-08"},
   {"nome": "Sofá-cama terracota", "preco": "1.132,62", "categoria": "Casa", "link": "https://s.shopee.com.br/7VIaW2e2wn", "imagem": "img/sofa-cama.jpg", "data": "2026-12-08"},
-
   {"nome": "Rack industrial madeira e ferro", "preco": "152,00", "categoria": "Casa", "link": "https://s.shopee.com.br/BVzmVCONE", "imagem": "img/rack.jpg", "data": "2026-12-08"},
   {"nome": "Sapateira com banco de palhinha", "preco": "246,90", "categoria": "Casa", "link": "https://s.shopee.com.br/1CZaCD1iD", "imagem": "img/sapateira.jpg", "data": "2026-12-08"},
   {"nome": "Aparador cantinho do café", "preco": "258,40", "categoria": "Casa", "link": "https://s.shopee.com.br/W8qB7B7hK", "imagem": "img/aparador-cafe.jpg", "data": "2026-12-08"},
