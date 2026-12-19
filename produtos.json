@@ -1,4 +1,13 @@
 [
+  {"nome": "Suporte de papel higiênico sem furar", "preco": "19,99", "categoria": "Banheiro", "link": "https://s.shopee.com.br/6VQKVZgHSs", "imagem": "img/suporte-papel-higienico-sem-furar.jpg", "data": "2026-12-20"},
+  {"nome": "Prateleira organizadora para banheiro", "preco": "46,99", "categoria": "Banheiro", "link": "https://s.shopee.com.br/6L6uJGgunr", "imagem": "img/prateleira-organizadora-banheiro.jpg", "data": "2026-12-20"},
+  {"nome": "Suporte porta shampoo com adesivo", "preco": "11,45", "categoria": "Banheiro", "link": "https://s.shopee.com.br/5VXnJjk5Ui", "imagem": "img/suporte-porta-shampoo-adesivo.jpg", "data": "2026-12-20"},
+  {"nome": "Penteadeira suspensa com gaveta", "preco": "63,90", "categoria": "Beleza", "link": "https://s.shopee.com.br/20xv9KW8X9", "imagem": "img/penteadeira-suspensa-gaveta.jpg", "data": "2026-12-20"},
+  {"nome": "Organizador de acrílico 2 andares", "preco": "21,99", "categoria": "Beleza", "link": "https://s.shopee.com.br/W97MZbqZs", "imagem": "img/organizador-acrilico-2-andares.jpg", "data": "2026-12-20"},
+  {"nome": "Organizador de maquiagem giratório 360º", "preco": "36,90", "categoria": "Beleza", "link": "https://s.shopee.com.br/LphAGcTur", "imagem": "img/organizador-maquiagem-giratorio.jpg", "data": "2026-12-20"},
+  {"nome": "Expositor de perfumes 3 andares", "preco": "29,99", "categoria": "Beleza", "link": "https://s.shopee.com.br/BWGxxd7Fq", "imagem": "img/expositor-perfumes-3-andares.jpg", "data": "2026-12-20"},
+  {"nome": "Porta pincel diamante 3 divisórias", "preco": "13,90", "categoria": "Beleza", "link": "https://s.shopee.com.br/1Cqledkap", "imagem": "img/porta-pincel-diamante.jpg", "data": "2026-12-20"},
+  {"nome": "Luminária LED pérola concha", "preco": "29,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/2VuBkGPUxR", "imagem": "img/luminaria-perola-concha.jpg", "data": "2026-12-20"},
   {"nome": "Porta frios duplo hermético", "preco": "16,88", "categoria": "Cozinha", "link": "https://s.shopee.com.br/7KzPx5NtTg", "imagem": "img/porta-frios-duplo.jpg", "data": "2026-12-19"},
   {"nome": "Porta ovos rolante 4 andares", "preco": "12,96", "categoria": "Cozinha", "link": "https://s.shopee.com.br/7VIq9ONG8j", "imagem": "img/porta-ovos-rolante.jpg", "data": "2026-12-19"},
   {"nome": "Estante com rodinhas multiuso", "preco": "72,99", "categoria": "Cozinha", "link": "https://s.shopee.com.br/7fcGLhMcnm", "imagem": "img/estante-rodinhas-multiuso.jpg", "data": "2026-12-19"},
