@@ -1,4 +1,11 @@
 [
+  {"nome": "Prateleira organizadora para máquina de lavar", "preco": "49,99", "categoria": "Casa", "link": "https://s.shopee.com.br/70MdCDbwEC", "imagem": "img/prateleira-maquina-de-lavar.jpg", "data": "2026-12-21"},
+  {"nome": "Varal de chão portátil", "preco": "49,99", "categoria": "Casa", "link": "https://s.shopee.com.br/7Ag3OWbItF", "imagem": "img/varal-de-chao-portatil.jpg", "data": "2026-12-21"},
+  {"nome": "Saco para lavar tênis na máquina", "preco": "16,46", "categoria": "Limpeza", "link": "https://s.shopee.com.br/6fjmnbdCuA", "imagem": "img/saco-lavar-tenis-maquina.jpg", "data": "2026-12-21"},
+  {"nome": "Escrivaninha para espaços pequenos com gaveta", "preco": "79,99", "categoria": "Quarto", "link": "https://s.shopee.com.br/4LLs1NBcUi", "imagem": "img/escrivaninha-espacos-pequenos.jpg", "data": "2026-12-21"},
+  {"nome": "Luminária de mesa LED de estudo", "preco": "49,90", "categoria": "Quarto", "link": "https://s.shopee.com.br/4VfIDgAz9l", "imagem": "img/luminaria-mesa-led-estudo.jpg", "data": "2026-12-21"},
+  {"nome": "Arara multiuso com sapateira e cabideiro", "preco": "42,49", "categoria": "Quarto", "link": "https://s.shopee.com.br/40j1clCtAg", "imagem": "img/arara-multiuso-sapateira.jpg", "data": "2026-12-21"},
+  {"nome": "Projetor de pôr do sol LED 16 cores", "preco": "27,73", "categoria": "Quarto", "link": "https://s.shopee.com.br/1W1geCqSvb", "imagem": "img/projetor-por-do-sol-led.jpg", "data": "2026-12-21"},
   {"nome": "Suporte de papel higiênico sem furar", "preco": "19,99", "categoria": "Banheiro", "link": "https://s.shopee.com.br/6VQKVZgHSs", "imagem": "img/suporte-papel-higienico-sem-furar.jpg", "data": "2026-12-20"},
   {"nome": "Prateleira organizadora para banheiro", "preco": "46,99", "categoria": "Banheiro", "link": "https://s.shopee.com.br/6L6uJGgunr", "imagem": "img/prateleira-organizadora-banheiro.jpg", "data": "2026-12-20"},
   {"nome": "Suporte porta shampoo com adesivo", "preco": "11,45", "categoria": "Banheiro", "link": "https://s.shopee.com.br/5VXnJjk5Ui", "imagem": "img/suporte-porta-shampoo-adesivo.jpg", "data": "2026-12-20"},
